@@ -1,6 +1,6 @@
 # Delimixx — downloads and support
 
-Delimixx is a CSV / TSV editor for Windows that keeps your files as they are: open a file, save it without editing, and you get the same bytes back (with the default save settings). Encoding, line endings and the final newline stay as they were; colors and column widths live in a separate sidecar file, never inside your CSV.
+Delimixx is a CSV / TSV editor for Windows that keeps your files as they are: open a file, save it without editing, and you get the same bytes back (with the default save settings). Encoding, line endings and the final newline stay as they were; column widths and hidden rows and columns live in a separate sidecar file, never inside your CSV.
 
 This repository holds the **releases** (signed Windows builds with SHA-256 checksums) and the **public issue tracker**. The source code is not published here.
 
@@ -30,7 +30,7 @@ Get-FileHash .\delimixx-<version>-prototype-win64.zip -Algorithm SHA256
 
 - Byte-for-byte saving of files you did not edit (with *Save format* on, the default, and the default quote settings); encoding, BOM, line endings and final newline kept after edits.
 - UTF-8, UTF-16, Shift-JIS, EUC-JP, JIS, GBK, GB18030, Big5 and EUC-KR, with automatic detection of the encoding and the delimiter.
-- Sidecar file (`.cvdeco`) for colors and widths, so your CSV holds only your data.
+- Sidecar file (`.cvdeco`) for column widths and hidden rows and columns, so your CSV holds only your data.
 - A backup before each overwrite (on by default); structure check for rows with the wrong number of columns; detection of external changes.
 - Grid editing, undo / redo, find and replace, sort, filter, split view, command palette, keyboard customization, light and dark themes. English and Japanese interface.
 
